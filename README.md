@@ -1,4 +1,4 @@
-Este projeto foi desenvolvido como parte da Imersão em Inteligência Artificial da Alura, no qual untilizei minha API do Gemini para criar embeddings, texto e realizar buscas semânticas em um conjunto de documentos.
+Este projeto foi desenvolvido como parte da Imersão em Inteligência Artificial da Alura, no qual utilizei minha API do Gemini para criar embeddings, texto e realizar buscas semânticas em um conjunto de documentos.
 
 ## Sobre a Imersão
 
